@@ -56,6 +56,6 @@
 
 * Feature Engineering & Preprocessing: Transformation of raw data into a suitable format for modeling. This includes encoding categorical variables (e.g., one-hot encoding for sex, smoker, region) and scaling numerical features.
 
-Model Training: Implementation and training of various regression algorithms (e.g., Linear Regression, Random Forest Regressor, Gradient Boosting) on the processed dataset.
+* Model Training: Implementation and training of various regression algorithms (e.g., Linear Regression, Random Forest Regressor, Gradient Boosting) on the processed dataset.
 
-Model Evaluation: Quantitative assessment of the model's predictive performance using standard regression metrics such as R-squared (R²) and Mean Squared Error (MSE).
+* Model Evaluation: Quantitative assessment of the model's predictive performance using standard regression metrics such as R-squared (R²) and Mean Squared Error (MSE).
